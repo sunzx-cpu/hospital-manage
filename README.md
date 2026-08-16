@@ -97,4 +97,5 @@
 | 患者 | zhangsan | 123456 |
 
 ## 许可证
-本项目遵循开源协议。
+
+本项目基于 [RuoYi](https://gitee.com/y_project/RuoYi) 开源项目，遵循 MIT 许可证开源协议。请参考项目 LICENSE 文件。
