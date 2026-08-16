@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="hospital-service" />
+        <module name="hospital-quartz" />
+        <module name="hospital-framework" />
+        <module name="hospital-generator" />
+        <module name="hospital-common" />
+        <module name="hospital-admin" />
+        <module name="hospital-system" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="hospital-admin" target="1.8" />
+      <module name="hospital-admin-admin" target="1.8" />
+      <module name="hospital-common" target="1.8" />
+      <module name="hospital-framework" target="1.8" />
+      <module name="hospital-generator" target="1.8" />
+      <module name="hospital-quartz" target="1.8" />
+      <module name="hospital-service" target="1.8" />
+      <module name="hospital-springboot" target="1.8" />
+      <module name="hospital-system" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

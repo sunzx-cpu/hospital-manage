@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.his.mapper.MedicineMapper">
+    
+    <resultMap type="Medicine" id="MedicineResult">
+        <result property="id"    column="id"    />
+        <result property="name"    column="name"    />
+        <result property="amount"    column="amount"    />
+        <result property="unit"    column="unit"    />
+        <result property="unitPrice"    column="unit_price"    />
+        <result property="publisher"    column="publisher"    />
+        <result property="delFlag"    column="del_flag"    />
+    </resultMap>
+
+    <sql id="selectMedicineVo">
+        select id, name, amount, unit, unit_price, publisher, del_flag from his_medicine
+    </sql>
+
+    <select id="selectMedicineList" parameterType="Medicine" resultMap="MedicineResult">
+        <include refid="selectMedicineVo"/>
+        <where>  
+            <if test="name != null  and name != ''"> and name like concat('%', #{name}, '%')</if>
+            <if test="amount != null  and amount != ''"> and amount = #{amount}</if>
+            <if test="unit != null  and unit != ''"> and unit = #{unit}</if>
+            <if test="unitPrice != null  and unitPrice != ''"> and unit_price = #{unitPrice}</if>
+            <if test="publisher != null  and publisher != ''"> and publisher like concat('%', #{publisher}, '%')</if>
+        </where>
+    </select>
+    
+    <select id="selectMedicineById" parameterType="Long" resultMap="MedicineResult">
+        <include refid="selectMedicineVo"/>
+        where id = #{id}
+    </select>
+        
+    <insert id="insertMedicine" parameterType="Medicine" useGeneratedKeys="true" keyProperty="id">
+        insert into his_medicine
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="name != null">name,</if>
+            <if test="amount != null">amount,</if>
+            <if test="unit != null">unit,</if>
+            <if test="unitPrice != null">unit_price,</if>
+            <if test="publisher != null">publisher,</if>
+            <if test="delFlag != null">del_flag,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="name != null">#{name},</if>
+            <if test="amount != null">#{amount},</if>
+            <if test="unit != null">#{unit},</if>
+            <if test="unitPrice != null">#{unitPrice},</if>
+            <if test="publisher != null">#{publisher},</if>
+            <if test="delFlag != null">#{delFlag},</if>
+         </trim>
+    </insert>
+
+    <update id="updateMedicine" parameterType="Medicine">
+        update his_medicine
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="name != null">name = #{name},</if>
+            <if test="amount != null">amount = #{amount},</if>
+            <if test="unit != null">unit = #{unit},</if>
+            <if test="unitPrice != null">unit_price = #{unitPrice},</if>
+            <if test="publisher != null">publisher = #{publisher},</if>
+            <if test="delFlag != null">del_flag = #{delFlag},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteMedicineById" parameterType="Long">
+        delete from his_medicine where id = #{id}
+    </delete>
+
+    <delete id="deleteMedicineByIds" parameterType="String">
+        delete from his_medicine where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

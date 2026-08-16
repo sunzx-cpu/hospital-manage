@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.his.mapper.RegisteredMapper">
+
+    <resultMap type="Registered" id="RegisteredResult">
+        <result property="id" column="id"/>
+        <result property="patientId" column="patient_id"/>
+        <result property="doctorId" column="doctor_id"/>
+        <result property="registerPrice" column="register_price"/>
+        <result property="registeredTime" column="registered_time"/>
+        <result property="pathogen" column="pathogen"/>
+        <result property="medicine" column="medicine"/>
+        <result property="delFlag" column="del_flag"/>
+        <result property="totalAmount" column="total_amount"/>
+        <result property="checkItem" column="check_item"/>
+        <result property="registeredStatus" column="registered_status"/>
+        <result property="payStatus" column="pay_status"/>
+        <result property="diagnosis" column="diagnosis"/>
+    </resultMap>
+
+    <sql id="selectRegisteredVo">
+        select id,
+               patient_id,
+               doctor_id,
+               register_price,
+               registered_time,
+               pathogen,
+               medicine,
+               del_flag,
+               total_amount,
+               check_item,
+               registered_status,
+               pay_status,
+               diagnosis
+        from his_registered
+    </sql>
+
+    <select id="selectRegisteredList" parameterType="Registered" resultMap="RegisteredResult">
+        <include refid="selectRegisteredVo"/>
+        <where>
+            <if test="delFlag != null ">and del_flag = #{delFlag}</if>
+            <if test="payStatus != null ">and pay_status = #{payStatus}</if>
+            <if test="patientId != null ">and patient_id = #{patientId}</if>
+            <if test="doctorId != null ">and doctor_id = #{doctorId}</if>
+            <if test="registerPrice != null ">and register_price = #{registerPrice}</if>
+            <if test="registeredTime != null ">and registered_time = #{registeredTime}</if>
+            <if test="pathogen != null  and pathogen != ''">and pathogen = #{pathogen}</if>
+            <if test="medicine != null  and medicine != ''">and medicine = #{medicine}</if>
+            <if test="registeredStatus != null  and registeredStatus != ''">and registered_status = #{registeredStatus}</if>
+            <if test="payStatus != null  and payStatus != ''">and pay_status = #{payStatus}</if>
+        </where>
+    </select>
+
+    <select id="selectRegisteredById" parameterType="Long" resultMap="RegisteredResult">
+        <include refid="selectRegisteredVo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertRegistered" parameterType="Registered" useGeneratedKeys="true" keyProperty="id">
+        insert into his_registered
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="patientId != null">patient_id,</if>
+            <if test="doctorId != null">doctor_id,</if>
+            <if test="registerPrice != null">register_price,</if>
+            <if test="registeredTime != null">registered_time,</if>
+            <if test="pathogen != null">pathogen,</if>
+            <if test="medicine != null">medicine,</if>
+            <if test="delFlag != null">del_flag,</if>
+            <if test="totalAmount != null">total_amount,</if>
+            <if test="checkItem != null">check_item,</if>
+            <if test="registeredStatus != null">registered_status,</if>
+            <if test="payStatus != null">pay_status,</if>
+            <if test="diagnosis != null">diagnosis,</if>
+        </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="patientId != null">#{patientId},</if>
+            <if test="doctorId != null">#{doctorId},</if>
+            <if test="registerPrice != null">#{registerPrice},</if>
+            <if test="registeredTime != null">#{registeredTime},</if>
+            <if test="pathogen != null">#{pathogen},</if>
+            <if test="medicine != null">#{medicine},</if>
+            <if test="delFlag != null">#{delFlag},</if>
+            <if test="totalAmount != null">#{total_amount},</if>
+            <if test="checkItem != null">#{check_item},</if>
+            <if test="registeredStatus != null">#{registeredStatus},</if>
+            <if test="payStatus != null">#{payStatus},</if>
+            <if test="diagnosis != null">#{diagnosis},</if>
+        </trim>
+    </insert>
+
+    <update id="updateRegistered" parameterType="Registered">
+        update his_registered
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="patientId != null">patient_id = #{patientId},</if>
+            <if test="doctorId != null">doctor_id = #{doctorId},</if>
+            <if test="registerPrice != null">register_price = #{registerPrice},</if>
+            <if test="registeredTime != null">registered_time = #{registeredTime},</if>
+            <if test="pathogen != null">pathogen = #{pathogen},</if>
+            <if test="medicine != null">medicine = #{medicine},</if>
+            <if test="delFlag != null">del_flag = #{delFlag},</if>
+            <if test="totalAmount != null">total_amount = #{totalAmount},</if>
+            <if test="checkItem != null">check_item = #{checkItem},</if>
+            <if test="registeredStatus != null">registered_status = #{registeredStatus},</if>
+            <if test="payStatus != null">pay_status = #{payStatus},</if>
+            <if test="diagnosis != null">diagnosis = #{diagnosis},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteRegisteredById" parameterType="Long">
+        delete
+        from his_registered
+        where id = #{id}
+    </delete>
+
+    <delete id="deleteRegisteredByIds" parameterType="String">
+        delete from his_registered where id in
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

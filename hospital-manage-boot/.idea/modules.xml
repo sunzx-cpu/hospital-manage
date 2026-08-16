@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/hospital-admin/hospital-admin.iml" filepath="$PROJECT_DIR$/hospital-admin/hospital-admin.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hospital-common/hospital-common.iml" filepath="$PROJECT_DIR$/hospital-common/hospital-common.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hospital-framework/hospital-framework.iml" filepath="$PROJECT_DIR$/hospital-framework/hospital-framework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hospital-generator/hospital-generator.iml" filepath="$PROJECT_DIR$/hospital-generator/hospital-generator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hospital-quartz/hospital-quartz.iml" filepath="$PROJECT_DIR$/hospital-quartz/hospital-quartz.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hospital-service/hospital-service.iml" filepath="$PROJECT_DIR$/hospital-service/hospital-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/hospital-springboot.iml" filepath="$PROJECT_DIR$/.idea/hospital-springboot.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hospital-system/hospital-system.iml" filepath="$PROJECT_DIR$/hospital-system/hospital-system.iml" />
+    </modules>
+  </component>
+</project>

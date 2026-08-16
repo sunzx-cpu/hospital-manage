@@ -1,0 +1,82 @@
+00:00:00.453 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-8888"]
+00:00:00.460 [restartedMain] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+00:00:00.460 [restartedMain] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.58]
+00:00:00.560 [restartedMain] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+00:00:03.987 [restartedMain] INFO  c.a.d.p.DruidDataSource - [init,998] - {dataSource-1} inited
+00:00:06.047 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1220] - Using default implementation for ThreadExecutor
+00:00:06.059 [restartedMain] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+00:00:06.059 [restartedMain] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.2 created.
+00:00:06.060 [restartedMain] INFO  o.q.s.RAMJobStore - [initialize,155] - RAMJobStore initialized.
+00:00:06.061 [restartedMain] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+00:00:06.061 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1374] - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+00:00:06.061 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1378] - Quartz scheduler version: 2.3.2
+00:00:06.061 [restartedMain] INFO  o.q.c.QuartzScheduler - [setJobFactory,2293] - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@415d72d1
+00:00:08.989 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Starting ProtocolHandler ["http-nio-8888"]
+00:00:09.387 [restartedMain] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+00:00:09.422 [restartedMain] INFO  c.r.RuoYiApplication - [logStarted,61] - Started RuoYiApplication in 14.053 seconds (JVM running for 15.305)
+00:00:25.264 [http-nio-8888-exec-1] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+00:01:56.468 [SpringApplicationShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+00:01:56.686 [SpringApplicationShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,666] - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+00:01:56.687 [SpringApplicationShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+00:01:56.689 [SpringApplicationShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,740] - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+00:01:56.689 [SpringApplicationShutdownHook] INFO  sys-user - [shutdownAsyncManager,31] - ====关闭后台任务任务线程池====
+00:01:56.715 [SpringApplicationShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2071] - {dataSource-1} closing ...
+00:01:56.763 [SpringApplicationShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2144] - {dataSource-1} closed
+00:02:05.564 [restartedMain] INFO  c.r.RuoYiApplication - [logStarting,55] - Starting RuoYiApplication using Java 1.8.0_351 on xiaobudeMacBook-Pro.local with PID 24027 (/Users/sunzx/Documents/other-project/hospital-mamage/hospital-springboot/hospital-admin/target/classes started by sunzx in /Users/sunzx/Documents/other-project/hospital-mamage/hospital-springboot)
+00:02:05.568 [restartedMain] INFO  c.r.RuoYiApplication - [logStartupProfileInfo,681] - The following 1 profile is active: "druid"
+00:02:05.570 [background-preinit] INFO  o.h.v.i.util.Version - [<clinit>,21] - HV000001: Hibernate Validator 6.2.2.Final
+00:02:10.592 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-8888"]
+00:02:10.594 [restartedMain] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+00:02:10.594 [restartedMain] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.58]
+00:02:10.697 [restartedMain] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+00:02:14.086 [restartedMain] INFO  c.a.d.p.DruidDataSource - [init,998] - {dataSource-1} inited
+00:02:16.072 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1220] - Using default implementation for ThreadExecutor
+00:02:16.085 [restartedMain] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+00:02:16.085 [restartedMain] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.2 created.
+00:02:16.086 [restartedMain] INFO  o.q.s.RAMJobStore - [initialize,155] - RAMJobStore initialized.
+00:02:16.087 [restartedMain] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+00:02:16.087 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1374] - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+00:02:16.087 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1378] - Quartz scheduler version: 2.3.2
+00:02:16.087 [restartedMain] INFO  o.q.c.QuartzScheduler - [setJobFactory,2293] - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@11f6ccda
+00:02:18.998 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Starting ProtocolHandler ["http-nio-8888"]
+00:02:19.463 [restartedMain] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+00:02:19.482 [restartedMain] INFO  c.r.RuoYiApplication - [logStarted,61] - Started RuoYiApplication in 14.562 seconds (JVM running for 15.861)
+00:02:21.634 [http-nio-8888-exec-1] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+00:22:42.133 [schedule-pool-2] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Logout][退出成功]
+00:23:01.960 [schedule-pool-1] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[manager][Success][登录成功]
+00:24:29.342 [schedule-pool-3] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[manager][Logout][退出成功]
+00:24:37.202 [schedule-pool-2] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Success][登录成功]
+14:35:59.673 [schedule-pool-30] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Logout][退出成功]
+14:36:12.387 [schedule-pool-8] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[doctor][Success][登录成功]
+14:38:27.053 [schedule-pool-31] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[doctor][Logout][退出成功]
+14:38:36.471 [schedule-pool-1] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[zhangsan][Success][登录成功]
+15:21:45.511 [schedule-pool-16] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[zhangsan][Logout][退出成功]
+15:22:00.102 [schedule-pool-33] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[doctor][Success][登录成功]
+15:22:27.846 [schedule-pool-17] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[doctor][Logout][退出成功]
+15:22:31.561 [schedule-pool-34] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Success][登录成功]
+15:25:49.228 [schedule-pool-18] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Logout][退出成功]
+15:25:58.037 [schedule-pool-36] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[doctor][Error][用户不存在/密码错误]
+15:26:05.461 [schedule-pool-37] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[doctor][Success][登录成功]
+16:20:42.383 [schedule-pool-19] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[doctor][Logout][退出成功]
+16:20:53.137 [schedule-pool-38] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[zhangsan][Success][登录成功]
+16:28:40.112 [schedule-pool-10] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[zhangsan][Logout][退出成功]
+16:28:47.644 [schedule-pool-39] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Success][登录成功]
+16:30:24.415 [schedule-pool-3] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Logout][退出成功]
+16:30:34.169 [schedule-pool-41] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[manager][Success][登录成功]
+16:47:46.271 [schedule-pool-21] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[manager][Logout][退出成功]
+16:47:50.332 [schedule-pool-42] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Success][登录成功]
+16:51:17.605 [schedule-pool-45] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Logout][退出成功]
